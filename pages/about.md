@@ -45,10 +45,10 @@ tags: [Page]
 
 ## Publications
 
-### Peer-Reviewed Journal Articles
+### Research Articles
 
-1. Author, A., Author, B., & Your Name, C. (Year). Title of paper. *Journal Name*, Volume(Issue), Pages. DOI.
-2. Your Name, A., Author, B., & Author, C. (Year). Title of paper. *Journal Name*, Volume(Issue), Pages. DOI.
+1. Koireng, T. R., Gupta, P., & Bharadwaj, P. (2026). Virtual receiver functions via conditional diffusion transformers for robust crustal imaging. *arXiv preprint* arXiv:2603.20902. [https://arxiv.org/abs/2603.20902](https://arxiv.org/abs/2603.20902)
+2. Koireng, T. R., & Bharadwaj, P. (2024). Enhanced receiver function imaging of crustal structures using symmetric autoencoders. *arXiv preprint* arXiv:2411.14182. [https://arxiv.org/abs/2411.14182](https://arxiv.org/abs/2411.14182)
 
 
 ### Conference Presentations
