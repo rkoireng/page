@@ -29,11 +29,23 @@ We tested the method on synthetic RFs from a 30 km crust with 8% azimuthal aniso
 - Virtual RFs inside the 100°–120° gap still match the true RFs, so the model interpolates over backazimuth.
 - The polarity reversal of the transverse RFs with backazimuth is clearly recovered.
 
+{% include aligner.html images="feature-img/Virtual-RF-synthetic.png" column=1 %}
+
+*Synthetic experiment, radial (left) and transverse (right) RFs by backazimuth: (a) our method, (b) linear averaging, (c) phase-weighted averaging, (d) true RFs. Both averages leave the 100°–120° gap empty and are noisy, while the virtual RFs fill the gap and follow the true RFs.*
+
 ## Real Data Results:
 
 **Cascadia subduction zone.** We used 16 stations on southern Vancouver Island and the Olympic Peninsula. Virtual radial RFs image the scattered S-waves (PtS, PptS, PpcS, PscS) from the two-layer subducting Juan de Fuca slab at nearly all stations. These phases are patchy in linearly averaged RFs. The phases at station SAXON suggest the slab extends about 250 km inland from the trench, further than earlier RF studies imaged it. Amplitudes after the slab phases are small, which indicates that nuisance effects are suppressed.
 
+{% include aligner.html images="feature-img/Virtual-RF-cascadia.png" column=1 %}
+
+*Radial RFs along the Cascadia transect at backazimuth 300°: (a) virtual RFs, (b) linearly averaged RFs, (c) the epicentral-distance bins used in (b). Colored lines mark the slab phases PtS, PptS, PpcS, PpmS, PscS and the continental Moho PmS.*
+
 **Southern California.** We used 80 CI-network stations. Anisotropy (fast-axis azimuth and delay time) was estimated by cosine fitting of the Moho PS arrival. Virtual RFs give better-constrained estimates, with smoother misfit surfaces and less trade-off between parameters, because they have full backazimuth coverage. The anisotropy is spatially coherent: it is small in the western Mojave and fault-perpendicular in the Central Transverse Ranges and Western Peninsular Ranges. It is stronger west of the San Andreas Fault than east of it.
+
+{% include aligner.html images="feature-img/Virtual-RF-NBS.png" column=1 %}
+
+*Station NBS: (a) virtual RFs and (b) linearly averaged RFs, with the backazimuth bins of (b) in (c). Panels (d) and (e) show the fit between fast-axis azimuth and delay time for each. The virtual RFs give a single well-defined maximum (ψ = −11°, δt = 0.5 s), while linear averaging gives a stretched, poorly constrained one (ψ = −65°, δt = 0.95 s).*
 
 ## Limitations and next steps:
 Virtual RFs come from a neural network, so interpolation is not guaranteed to be physically accurate. We check them against held-out RFs, spatial coherence between nearby stations, and smoothness across conditions. Future work includes joint training on several phases (P, S, SKS, PKP), uncertainty quantification from the spread of generated samples, and extension to deeper mantle structure.
